@@ -1,0 +1,37 @@
+{
+	"version": 1,
+	"changelists": [
+		{
+			"guid": "00000000000000000000000000000000",
+			"description": "Default Uncontrolled Changelist",
+			"files": [
+				"C:/Users/ALUMNO/Documents/Unreal Projects/Arena/Content/__ExternalActors__/Variant_Shooter/Lvl_ArenaShooter/E/6D/Y3F8A9365A2CVFTPWYCEF7.uasset",
+				"C:/Users/ALUMNO/Documents/Unreal Projects/Arena/Content/Fab/PREY_Shotgun/prey_shotgun/Textures/prey_shotgun_texture_0.uasset",
+				"C:/Users/ALUMNO/Documents/Unreal Projects/Arena/Content/Fab/PREY_Shotgun/prey_shotgun/Textures/prey_shotgun_texture_1.uasset",
+				"C:/Users/ALUMNO/Documents/Unreal Projects/Arena/Content/Fab/PREY_Shotgun/prey_shotgun/Textures/prey_shotgun_texture_2.uasset",
+				"C:/Users/ALUMNO/Documents/Unreal Projects/Arena/Content/Fab/PREY_Shotgun/prey_shotgun/Textures/prey_shotgun_texture_3.uasset",
+				"C:/Users/ALUMNO/Documents/Unreal Projects/Arena/Content/Fab/PREY_Shotgun/prey_shotgun/Textures/prey_shotgun_texture_4.uasset",
+				"C:/Users/ALUMNO/Documents/Unreal Projects/Arena/Content/Fab/PREY_Shotgun/prey_shotgun/Textures/prey_shotgun_texture_5.uasset",
+				"C:/Users/ALUMNO/Documents/Unreal Projects/Arena/Content/Fab/PREY_Shotgun/prey_shotgun/Materials/Material_003.uasset",
+				"C:/Users/ALUMNO/Documents/Unreal Projects/Arena/Content/Fab/PREY_Shotgun/prey_shotgun/Materials/Material_010.uasset",
+				"C:/Users/ALUMNO/Documents/Unreal Projects/Arena/Content/Fab/PREY_Shotgun/prey_shotgun/StaticMeshes/prey_shotgun.uasset",
+				"C:/Users/ALUMNO/Documents/Unreal Projects/Arena/Content/Fab/PREY_Shotgun/prey_shotgun/StaticMeshes/SK_prey_shotgun.uasset",
+				"C:/Users/ALUMNO/Documents/Unreal Projects/Arena/Content/Fab/PREY_Shotgun/prey_shotgun/StaticMeshes/SKM_prey_shotgun.uasset",
+				"C:/Users/ALUMNO/Documents/Unreal Projects/Arena/Content/Variant_Shooter/Blueprints/Pickups/BP_ShooterWeaponBase.uasset",
+				"C:/Users/ALUMNO/Documents/Unreal Projects/Arena/Content/Variant_Shooter/Blueprints/Pickups/DT_WeaponList.uasset",
+				"C:/Users/ALUMNO/Documents/Unreal Projects/Arena/Content/__ExternalActors__/Variant_Shooter/Lvl_ArenaShooter/1/HU/QV23357J2OCOWALK273DTD.uasset",
+				"C:/Users/ALUMNO/Documents/Unreal Projects/Arena/Content/Variant_Shooter/Blueprints/Pickups/Projectiles/ShootgunBullet.uasset",
+				"C:/Users/ALUMNO/Documents/Unreal Projects/Arena/Content/Variant_Shooter/Blueprints/Pickups/Projectiles/ColorShootgunBullet.uasset",
+				"C:/Users/ALUMNO/Documents/Unreal Projects/Arena/Content/Variant_Shooter/Blueprints/Pickups/Weapons/BP_ShooterWeapon_Rifle.uasset",
+				"C:/Users/ALUMNO/Documents/Unreal Projects/Arena/Content/Variant_Shooter/Blueprints/Pickups/BP_Shootgun_Pickup.uasset",
+				"C:/Users/ALUMNO/Documents/Unreal Projects/Arena/Content/Tactical_Weapon_Demo/Blueprints/BP_SSG_Guns_Pack_01.uasset",
+				"C:/Users/ALUMNO/Documents/Unreal Projects/Arena/Content/Variant_Shooter/Blueprints/Pickups/BP_Gun_Picker.uasset",
+				"C:/Users/ALUMNO/Documents/Unreal Projects/Arena/Content/Variant_Shooter/Blueprints/Pickups/Weapons/GunNew.uasset",
+				"C:/Users/ALUMNO/Documents/Unreal Projects/Arena/Content/__ExternalActors__/Variant_Shooter/Lvl_ArenaShooter/1/HI/J3T6J5OBGX3UBGEZDMTXUL.uasset",
+				"C:/Users/ALUMNO/Documents/Unreal Projects/Arena/Content/Variant_Shooter/Blueprints/Pickups/Weapons/BP_ShooterWeapon_Pistol.uasset",
+				"C:/Users/ALUMNO/Documents/Unreal Projects/Arena/Content/Tactical_Weapon_Demo/Meshes/SKM_SSG_Guns_Pack_01.uasset",
+				"C:/Users/ALUMNO/Documents/Unreal Projects/Arena/Content/Tactical_Weapon_Demo/Meshes/SK_SSG_Guns_Pack_01.uasset"
+			]
+		}
+	]
+}
