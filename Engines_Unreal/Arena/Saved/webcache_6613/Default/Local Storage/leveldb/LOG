@@ -1,2 +1,3 @@
-2026/11/26-10:37:10.225 4e48 Creating DB C:\Users\ALUMNO\Documents\Unreal Projects\Arena\Saved\webcache_6613\Default\Local Storage\leveldb since it was missing.
-2026/11/26-10:37:10.237 4e48 Reusing MANIFEST C:\Users\ALUMNO\Documents\Unreal Projects\Arena\Saved\webcache_6613\Default\Local Storage\leveldb/MANIFEST-000001
+2026/11/29-05:50:07.124 fe4 Reusing MANIFEST I:\Documentos\Escuela\Programacion\GitHub\TuNombre7timo_ProgramacionEnEngine-s\Engines_Unreal\Arena\Saved\webcache_6613\Default\Local Storage\leveldb/MANIFEST-000001
+2026/11/29-05:50:07.129 fe4 Recovering log #10
+2026/11/29-05:50:07.131 fe4 Reusing old log I:\Documentos\Escuela\Programacion\GitHub\TuNombre7timo_ProgramacionEnEngine-s\Engines_Unreal\Arena\Saved\webcache_6613\Default\Local Storage\leveldb/000010.log 
