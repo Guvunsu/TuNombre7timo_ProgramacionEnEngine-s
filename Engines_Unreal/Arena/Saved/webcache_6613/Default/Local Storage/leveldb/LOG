@@ -1,3 +1,14 @@
-2026/11/29-05:50:07.124 fe4 Reusing MANIFEST I:\Documentos\Escuela\Programacion\GitHub\TuNombre7timo_ProgramacionEnEngine-s\Engines_Unreal\Arena\Saved\webcache_6613\Default\Local Storage\leveldb/MANIFEST-000001
-2026/11/29-05:50:07.129 fe4 Recovering log #10
-2026/11/29-05:50:07.131 fe4 Reusing old log I:\Documentos\Escuela\Programacion\GitHub\TuNombre7timo_ProgramacionEnEngine-s\Engines_Unreal\Arena\Saved\webcache_6613\Default\Local Storage\leveldb/000010.log 
+2026/12/07-18:16:22.634 6ab4 Reusing MANIFEST I:\Documentos\Escuela\Programacion\GitHub\TuNombre7timo_ProgramacionEnEngine-s\Engines_Unreal\Arena\Saved\webcache_6613\Default\Local Storage\leveldb/MANIFEST-000001
+2026/12/07-18:16:22.641 6ab4 Recovering log #13
+2026/12/07-18:16:22.641 6ab4 Level-0 table #16: started
+2026/12/07-18:16:22.649 6ab4 Level-0 table #16: 88622 bytes OK
+2026/12/07-18:16:22.654 6ab4 Delete type=0 #13
+2026/12/07-18:16:22.668 6af0 Compacting 4@0 + 1@1 files
+2026/12/07-18:16:22.676 6af0 Generated table #18@0: 11 keys, 31948 bytes
+2026/12/07-18:16:22.676 6af0 Compacted 4@0 + 1@1 files => 31948 bytes
+2026/12/07-18:16:22.677 6af0 compacted to: files[ 0 1 1 0 0 0 0 ]
+2026/12/07-18:16:22.677 6af0 Delete type=2 #7
+2026/12/07-18:16:22.678 6af0 Delete type=2 #9
+2026/12/07-18:16:22.678 6af0 Delete type=2 #11
+2026/12/07-18:16:22.678 6af0 Delete type=2 #14
+2026/12/07-18:16:22.678 6af0 Delete type=2 #16
