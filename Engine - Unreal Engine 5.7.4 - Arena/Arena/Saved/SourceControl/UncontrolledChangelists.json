@@ -1,0 +1,24 @@
+{
+	"version": 1,
+	"changelists": [
+		{
+			"guid": "00000000000000000000000000000000",
+			"description": "Default Uncontrolled Changelist",
+			"files": [
+				"I:/Documentos/Escuela/Programacion/GitHub/TuNombre7timo_ProgramacionEnEngine-s/Engine - Unreal Engine 5.7.4 - Arena/Arena/Content/Variant_Shooter/Blueprints/Pickups/Weapons/BP_ShooterWeapon_AK47.uasset",
+				"I:/Documentos/Escuela/Programacion/GitHub/TuNombre7timo_ProgramacionEnEngine-s/Engine - Unreal Engine 5.7.4 - Arena/Arena/Content/Variant_Shooter/Blueprints/Pickups/Weapons/BP_ShooterWeapon_M4A1.uasset",
+				"I:/Documentos/Escuela/Programacion/GitHub/TuNombre7timo_ProgramacionEnEngine-s/Engine - Unreal Engine 5.7.4 - Arena/Arena/Content/Variant_Shooter/Blueprints/Pickups/Weapons/BP_ShooterWeapon_Rifle.uasset",
+				"I:/Documentos/Escuela/Programacion/GitHub/TuNombre7timo_ProgramacionEnEngine-s/Engine - Unreal Engine 5.7.4 - Arena/Arena/Content/Variant_Shooter/Blueprints/Pickups/Weapons/BP_ShooterWeapon_Sniper.uasset",
+				"I:/Documentos/Escuela/Programacion/GitHub/TuNombre7timo_ProgramacionEnEngine-s/Engine - Unreal Engine 5.7.4 - Arena/Arena/Content/Variant_Shooter/Blueprints/Pickups/Projectiles/ShootgunBullet.uasset",
+				"I:/Documentos/Escuela/Programacion/GitHub/TuNombre7timo_ProgramacionEnEngine-s/Engine - Unreal Engine 5.7.4 - Arena/Arena/Content/__ExternalActors__/Variant_Shooter/Lvl_ArenaShooter/8/UN/BGCPKPNC5F4JNFR9ZJS729.uasset",
+				"I:/Documentos/Escuela/Programacion/GitHub/TuNombre7timo_ProgramacionEnEngine-s/Engine - Unreal Engine 5.7.4 - Arena/Arena/Content/__ExternalActors__/Variant_Shooter/Lvl_ArenaShooter/7/4C/AYGHWUNK2G3QAN71HFT1EJ.uasset",
+				"I:/Documentos/Escuela/Programacion/GitHub/TuNombre7timo_ProgramacionEnEngine-s/Engine - Unreal Engine 5.7.4 - Arena/Arena/Content/__ExternalActors__/Variant_Shooter/Lvl_ArenaShooter/D/73/ZZIZWNY1LRTFJ6GW15YOXB.uasset",
+				"I:/Documentos/Escuela/Programacion/GitHub/TuNombre7timo_ProgramacionEnEngine-s/Engine - Unreal Engine 5.7.4 - Arena/Arena/Content/__ExternalActors__/Variant_Shooter/Lvl_ArenaShooter/5/TO/2VA143RSR4E7A8138HI1YM.uasset",
+				"I:/Documentos/Escuela/Programacion/GitHub/TuNombre7timo_ProgramacionEnEngine-s/Engine - Unreal Engine 5.7.4 - Arena/Arena/Content/Variant_Shooter/Blueprints/AI/BP_ShooterNPC.uasset",
+				"I:/Documentos/Escuela/Programacion/GitHub/TuNombre7timo_ProgramacionEnEngine-s/Engine - Unreal Engine 5.7.4 - Arena/Arena/Content/Variant_Shooter/Blueprints/AI/BP_ShooterNPCSpawner.uasset",
+				"I:/Documentos/Escuela/Programacion/GitHub/TuNombre7timo_ProgramacionEnEngine-s/Engine - Unreal Engine 5.7.4 - Arena/Arena/Content/__ExternalActors__/Variant_Shooter/Lvl_ArenaShooter/B/6O/EXP7IV7TE109NE10NGP8IV.uasset",
+				"I:/Documentos/Escuela/Programacion/GitHub/TuNombre7timo_ProgramacionEnEngine-s/Engine - Unreal Engine 5.7.4 - Arena/Arena/Content/__ExternalActors__/Variant_Shooter/Lvl_ArenaShooter/D/NO/BPXMAPKEVZFGM65JWI2J2C.uasset"
+			]
+		}
+	]
+}
